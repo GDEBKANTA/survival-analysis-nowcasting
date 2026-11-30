@@ -1,0 +1,4 @@
+Model,MAE,RMSE,Mean Bias,95% PI Coverage
+Naive,32.95,42.47,-32.95,
+Simple_Delay,8.23,14.71,-3.65,
+Kaplan_Meier,8.23,14.71,-3.65,0.83
