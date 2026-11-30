@@ -60,7 +60,7 @@ These are results reported in the project document, not independently re-run or 
 ## Repository contents
 
 - [`Survival_analysis_nowcasting.ipynb`](./Survival_analysis_nowcasting.ipynb) — Python notebook containing the synthetic-data demonstration, Kaplan–Meier completeness correction, reporting-triangle visualization, bootstrap/Poisson intervals, and backtesting experiments.
-- [`docs/REPORT_OVERVIEW.md`](./docs/REPORT_OVERVIEW.md) — summary of the internship report, methodology, results, and conclusions.
+- [`docs/INTERNSHIP_PROJECT_REPORT.md`](./docs/INTERNSHIP_PROJECT_REPORT.md) — full web-readable Markdown edition of the supplied internship report, including its sections, methodology, results, tables, conclusion, and references.\n- [`docs/REPORT_OVERVIEW.md`](./docs/REPORT_OVERVIEW.md) — concise summary of the internship report.
 
 ## Getting started
 
