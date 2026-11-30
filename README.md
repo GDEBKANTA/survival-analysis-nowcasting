@@ -21,15 +21,32 @@ The project was developed as an autumn internship project at the **Institute of 
 
 ## Method at a glance
 
-For a case with reporting delay (D), the survival function is (S(d)=P(D>d)), and reporting completeness by delay (d) is (F(d)=1-S(d)).
+Let $D$ denote the reporting delay for a case. The **reporting-delay survival function** is
 
-At cutoff date (T), let (C_t(T)) be the cases for event date (t) already recorded by that cutoff, and let (a=T-t) be the elapsed reporting age. The nowcast is
+$$
+S(d) = P(D > d),
+$$
 
-[
-\widehat N_t(T)=\frac{C_t(T)}{\max(\widehat F(a),0.15)}.
-]
+which represents the probability that a case has not yet been reported by delay day $d$. The corresponding **reporting completeness function** is
 
-The completeness floor of 0.15 limits unstable inflation when very few same-day reports have arrived. Bootstrap resampling of historical delays and Poisson simulation are used to construct prediction intervals.
+$$
+F(d) = 1 - S(d).
+$$
+
+At a data cutoff date $T$, let $C_t(T)$ denote the number of cases with event date $t$ that have been reported by date $T$. The elapsed reporting age of that event-date cohort is $a = T - t$.
+
+The nowcast estimates the final number of cases for event date $t$ by adjusting the observed count for the estimated proportion already reported:
+
+$$
+\widehat{N}_t(T)
+=
+\frac{C_t(T)}
+{\max\left(\widehat{F}(a),\,0.15\right)}.
+$$
+
+Here, $\widehat{F}(a)$ is the estimated reporting completeness at age $a$. The completeness floor of **0.15** prevents the estimate from becoming excessively large when only a small proportion of cases has been reported, particularly for very recent event dates.
+
+To quantify uncertainty, the workflow uses **bootstrap resampling** of historical reporting delays and **Poisson simulation** of the unreported cases. The resulting simulated nowcasts are used to construct 95% prediction intervals.
 
 ## Reported results
 
