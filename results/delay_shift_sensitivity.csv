@@ -1,0 +1,3 @@
+Model configuration,MAE,RMSE,Mean Bias
+14-Day Censoring-Aware KM,34.72,39.44,-33.72
+56-Day Censoring-Aware KM,44.83,47.11,-44.83
