@@ -37,12 +37,7 @@ At a data cutoff date $T$, let $C_t(T)$ denote the number of cases with event da
 
 The nowcast estimates the final number of cases for event date $t$ by adjusting the observed count for the estimated proportion already reported:
 
-$$
-\widehat{N}_t(T)
-=
-\frac{C_t(T)}
-{\max\left(\widehat{F}(a),\,0.15\right)}.
-$$
+![Nowcast equation: N-hat sub t of T equals C sub t of T divided by the maximum of F-hat of a and 0.15](https://latex.codecogs.com/svg.image?%5Cdisplaystyle%20%5Cwidehat%7BN%7D_t(T)%3D%5Cfrac%7BC_t(T)%7D%7B%5Cmax%5Cleft(%5Cwidehat%7BF%7D(a)%2C%5C%200.15%5Cright)%7D)
 
 Here, $\widehat{F}(a)$ is the estimated reporting completeness at age $a$. The completeness floor of **0.15** prevents the estimate from becoming excessively large when only a small proportion of cases has been reported, particularly for very recent event dates.
 
